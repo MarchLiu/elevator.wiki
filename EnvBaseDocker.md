@@ -1,5 +1,5 @@
 任务 issue 
- - #2
+ - [#2](https://github.com/MarchLiu/elevator/issues/2)
 
 这个任务旨在验证如何通过 stdin/stdout 与docker 实例交互，完成有状态和无状态的算法执行过程。
 
