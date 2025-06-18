@@ -12,7 +12,7 @@ class Elevator(BaseModel):
     level: int
     direction: Literal["up", "down"]
     want_level: int
-    current: int
+    current: dict[int, int] = Field(default_factory=dict)
     tick: int
 
 class CallAction(BaseModel):
