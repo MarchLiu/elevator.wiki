@@ -39,6 +39,14 @@
 
 实际上，这个过程我们已经提交，在 [d45ce](https://github.com/MarchLiu/elevator/commit/3f8501a8df95d4fff156515bdecd5afa418d45ce) 。后面的开发，我们也遵循同样的方式，逐步拆解，逐个寻找最小实现，然后完成它。
 
+在项目根目录运行
+```bash
+source venv/bin/activate
+export PYTHONPATH=`pwd`/backend
+python backend/test/models/env_tests.py
+```
+可以运行这个测试程序。
+
 在前面的讨论中我们可以发现：
 * 设计和实现不一定有严格的先后顺序，开发可以在一些功能设计明确后就开始，而一些开发过程可以反过来促进设计工作，这对于小团队，或者科研、探索类型的开发任务中，尤其重要。
 * 设计和规划的足够细致，就会发现很多开发任务没有先后依赖，可以并行的进行。设计越明确，越细致，往往任务就更容易分解。
