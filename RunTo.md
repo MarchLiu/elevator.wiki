@@ -21,7 +21,7 @@ git push --force-with-lease
 
 在完成 test call 0 和 test call 1 之后，我们的目标就是继续单人场景，完成整个过程。
 
-接下来我们 #4 要实现并验证，乘客是否可以在目的楼层正确的离开。
+接下来我们 [#4](https://github.com/MarchLiu/elevator/issues/4) 要实现并验证，乘客是否可以在目的楼层正确的离开。
 1. 构造一个要从1楼前往2楼的乘客
 1. 一部电梯在1楼打开
 1. 乘客进入电梯
